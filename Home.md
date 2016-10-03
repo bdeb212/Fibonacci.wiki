@@ -1,1 +1,1 @@
-Welcome to the Fibonacci wiki!
+![](https://github.com/bdeb212/Fibonacci/blob/master/fibonacci.PNG)
